@@ -1,4 +1,4 @@
-# repx — Usage Guide
+# Usage Guide
 
 Welcome to the official **repx** Wiki. This guide covers installation, common workflows, flag execution order, real-world pipelines, and troubleshooting for **repx v1.2.0**.
 
